@@ -1,6 +1,6 @@
-### Hi, I'm JK 👋
+### Hi, I'm John 👋
 
-I build free, open-source apps for the TV and the phone: clean, fast, remote-friendly, with no ads, no tracking and no accounts. Most of them start with something I love, like climbing or a good film night, and a feeling that it could look and work better on the big screen.
+I build apps for the TV and the android phones: clean, fast, remote-friendly, with no ads, no tracking and no accounts. Most of them start with something I love, like climbing, coffee or a good movie night, and a feeling that it could look and work better.
 
 If something I made is useful to you, a coffee helps fund new features, fixes and testing on real devices. Thank you.
 
